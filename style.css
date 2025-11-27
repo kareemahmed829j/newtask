@@ -1,0 +1,107 @@
+
+/* Container للأخبار */
+#products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #f9f9f9;
+}
+
+/* كل كارد خبر */
+#products div {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#products div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* صورة الخبر */
+.imge {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* عنوان الخبر */
+.title {
+  font-size: 1.2rem;
+  margin: 15px 15px 5px 15px;
+  color: #333;
+}
+
+/* خط فاصل */
+hr {
+  margin: 0 15px;
+  border: none;
+  border-top: 1px solid #eee;
+}
+
+/* وصف الخبر */
+.description {
+  font-size: 1rem;
+  margin: 10px 15px;
+  color: #555;
+  flex-grow: 1;
+}
+
+/* اسم الكاتب */
+.author {
+  font-size: 0.9rem;
+  margin: 10px 15px 15px 15px;
+  color: #888;
+  text-align: right;
+}
+
+
+
+
+/* صندوق رسالة الخطأ */
+#error .error-box {
+  background: #fff3f3;
+  border-left: 5px solid #e63946;
+  padding: 15px 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  animation: fadeIn 0.4s ease;
+}
+
+/* عنوان الخطأ */
+.error-box .Error {
+  color: #e63946;
+  font-size: 22px;
+  margin: 0;
+  font-weight: 700;
+}
+
+/* وصف الخطأ */
+.error-box .description-error {
+  color: #555;
+  font-size: 16px;
+  margin: 10px 0 0;
+  line-height: 1.5;
+}
+
+/* فاصل الخط */
+.error-box hr {
+  border: none;
+  height: 1px;
+  background: #e0a8a8;
+  margin: 10px 0;
+}
+
+/* حركة ظهور الرسالة */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
